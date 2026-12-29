@@ -1,134 +1,565 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BONSAI PHA-HTEE | Social Media</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
+  <meta name="theme-color" content="#123D2B">
+  <meta name="description" content="Connect with AVIN JOHN on Facebook, TikTok, YouTube and Instagram.">
 
-body {
-  min-height: 100vh;
-  font-family: Arial, sans-serif;
-  background: linear-gradient(145deg, #080808, #202020, #080808);
-  color: white;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 25px;
-}
+  <title>AVIN JOHN | Official Social Profile</title>
 
-.container {
-  width: 100%;
-  max-width: 420px;
-  text-align: center;
-  padding: 38px 25px;
-  border: 1px solid #a88746;
-  border-radius: 25px;
-  background: rgba(255,255,255,0.04);
-  box-shadow: 0 15px 50px rgba(0,0,0,0.5);
-}
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-.avatar {
-  width: 105px;
-  height: 105px;
-  border-radius: 50%;
-  border: 3px solid #d4af65;
-  margin: 0 auto 20px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  font-size: 35px;
-  font-weight: bold;
-  color: #e3c17b;
-  background: #171717;
-}
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
-h1 {
-  font-size: 30px;
-  letter-spacing: 3px;
-  color: #e4c27a;
-  margin-bottom: 10px;
-}
+  <style>
 
-.subtitle {
-  color: #aaa;
-  font-size: 13px;
-  letter-spacing: 3px;
-  margin-bottom: 32px;
-}
+    /* =========================
+       GLOBAL SETTINGS
+    ========================= */
 
-.social {
-  display: block;
-  padding: 17px;
-  margin: 15px 0;
-  border: 1px solid #b99555;
-  border-radius: 12px;
-  color: #f5dfb0;
-  text-decoration: none;
-  font-size: 16px;
-  font-weight: bold;
-  transition: 0.3s;
-}
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-.social:hover {
-  background: #c49b54;
-  color: #111;
-  transform: translateY(-3px);
-}
+    :root {
+      --green: #123D2B;
+      --dark-green: #081E14;
+      --light-green: #28583D;
+      --gold: #D4AF37;
+      --light-gold: #F2D98B;
+      --white: #FFFFFF;
+    }
 
-.footer {
-  color: #777;
-  font-size: 12px;
-  margin-top: 30px;
-}
-</style>
+    body {
+      min-height: 100vh;
+      font-family: 'Inter', sans-serif;
+      color: var(--white);
+
+      background:
+        radial-gradient(
+          circle at 50% 0%,
+          #356C49 0%,
+          #17452F 35%,
+          #0C2C1D 70%,
+          #06170F 100%
+        );
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      padding: 30px 16px;
+      overflow-x: hidden;
+    }
+
+    /* Background Decoration */
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+
+      background-image:
+        radial-gradient(
+          circle,
+          rgba(212,175,55,0.12) 1px,
+          transparent 1px
+        );
+
+      background-size: 35px 35px;
+      pointer-events: none;
+    }
+
+    /* =========================
+       MAIN CONTAINER
+    ========================= */
+
+    .container {
+      position: relative;
+      width: 100%;
+      max-width: 440px;
+
+      padding: 38px 27px;
+
+      text-align: center;
+
+      background: rgba(5, 25, 16, 0.78);
+
+      border: 1px solid rgba(212,175,55,0.65);
+      border-radius: 28px;
+
+      box-shadow:
+        0 25px 70px rgba(0,0,0,0.45),
+        inset 0 1px 0 rgba(255,255,255,0.08);
+
+      backdrop-filter: blur(15px);
+
+      animation: fadeIn 1s ease;
+    }
+
+    /* =========================
+       LOGO
+    ========================= */
+
+    .logo-frame {
+      width: 180px;
+      height: 180px;
+
+      margin: 0 auto 23px;
+
+      border: 3px solid var(--gold);
+      border-radius: 24px;
+
+      overflow: hidden;
+
+      background: #D8B58A;
+
+      box-shadow:
+        0 0 25px rgba(212,175,55,0.25),
+        0 8px 25px rgba(0,0,0,0.3);
+
+      animation: logoGlow 3s infinite alternate;
+    }
+
+    .logo {
+      width: 100%;
+      height: 100%;
+      display: block;
+
+      object-fit: contain;
+    }
+
+    /* =========================
+       NAME & DESCRIPTION
+    ========================= */
+
+    h1 {
+      font-family: 'Cinzel', serif;
+
+      font-size: 30px;
+      font-weight: 700;
+
+      letter-spacing: 3px;
+
+      color: var(--light-gold);
+
+      margin-bottom: 10px;
+
+      text-shadow:
+        0 2px 15px rgba(212,175,55,0.25);
+    }
+
+    .subtitle {
+      color: #C4D8CA;
+
+      font-size: 12px;
+      letter-spacing: 4px;
+
+      margin-bottom: 30px;
+    }
+
+    .gold-line {
+      width: 65px;
+      height: 2px;
+
+      margin: 0 auto 28px;
+
+      background: linear-gradient(
+        90deg,
+        transparent,
+        var(--gold),
+        transparent
+      );
+    }
+
+    /* =========================
+       SOCIAL BUTTONS
+    ========================= */
+
+    .social {
+      position: relative;
+
+      display: flex;
+      align-items: center;
+
+      gap: 15px;
+
+      width: 100%;
+
+      padding: 14px 17px;
+      margin: 15px 0;
+
+      border: 1px solid rgba(212,175,55,0.65);
+      border-radius: 16px;
+
+      background: linear-gradient(
+        135deg,
+        rgba(36,91,60,0.95),
+        rgba(13,47,30,0.95)
+      );
+
+      color: #F2D98B;
+      text-decoration: none;
+
+      text-align: left;
+
+      overflow: hidden;
+
+      box-shadow:
+        0 6px 18px rgba(0,0,0,0.2),
+        inset 0 1px 0 rgba(255,255,255,0.07);
+
+      transition: all 0.35s ease;
+    }
+
+    /* Shimmer Effect */
+
+    .social::before {
+      content: "";
+
+      position: absolute;
+
+      top: 0;
+      left: -120%;
+
+      width: 65%;
+      height: 100%;
+
+      background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255,255,255,0.16),
+        transparent
+      );
+
+      transform: skewX(-25deg);
+
+      transition: left 0.65s ease;
+    }
+
+    .social:hover::before {
+      left: 150%;
+    }
+
+    .social:hover {
+      transform: translateY(-4px);
+
+      border-color: var(--light-gold);
+
+      background: linear-gradient(
+        135deg,
+        #D4AF37,
+        #F2D98B
+      );
+
+      color: #123D2B;
+
+      box-shadow:
+        0 10px 28px rgba(212,175,55,0.25);
+    }
+
+    .social:active {
+      transform: scale(0.97);
+    }
+
+    /* =========================
+       SOCIAL ICONS
+    ========================= */
+
+    .brand-icon {
+      width: 46px;
+      height: 46px;
+
+      flex-shrink: 0;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      border-radius: 13px;
+
+      color: white;
+      font-size: 22px;
+
+      box-shadow:
+        0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    .facebook-icon {
+      background: #1877F2;
+    }
+
+    .tiktok-icon {
+      background: #111111;
+      color: #FFFFFF;
+    }
+
+    .youtube-icon {
+      background: #E62117;
+    }
+
+    .instagram-icon {
+      background: linear-gradient(
+        45deg,
+        #FCAF45,
+        #DD2A7B,
+        #8134AF,
+        #515BD4
+      );
+    }
+
+    /* =========================
+       BUTTON TEXT
+    ========================= */
+
+    .social-info {
+      flex: 1;
+    }
+
+    .social-name {
+      display: block;
+
+      font-size: 15px;
+      font-weight: 700;
+
+      margin-bottom: 4px;
+    }
+
+    .social-desc {
+      display: block;
+
+      font-size: 11px;
+      opacity: 0.75;
+    }
+
+    .arrow {
+      font-size: 19px;
+
+      color: var(--light-gold);
+
+      transition: transform 0.3s ease;
+    }
+
+    .social:hover .arrow {
+      color: #123D2B;
+      transform: translate(3px, -3px);
+    }
+
+    /* =========================
+       FOOTER
+    ========================= */
+
+    .footer {
+      margin-top: 30px;
+
+      color: #AFC7B5;
+
+      font-size: 11px;
+      letter-spacing: 2px;
+
+      line-height: 1.8;
+    }
+
+    .footer span {
+      color: var(--gold);
+    }
+
+    /* =========================
+       ANIMATIONS
+    ========================= */
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes logoGlow {
+      from {
+        box-shadow: 0 0 12px rgba(212,175,55,0.2);
+      }
+
+      to {
+        box-shadow: 0 0 28px rgba(212,175,55,0.5);
+      }
+    }
+
+    /* =========================
+       MOBILE RESPONSIVE
+    ========================= */
+
+    @media (max-width: 480px) {
+
+      body {
+        padding: 20px 13px;
+      }
+
+      .container {
+        padding: 30px 19px;
+        border-radius: 23px;
+      }
+
+      .logo-frame {
+        width: 155px;
+        height: 155px;
+      }
+
+      h1 {
+        font-size: 25px;
+      }
+
+      .social {
+        padding: 13px 14px;
+      }
+
+    }
+
+    /* Reduce motion accessibility */
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+
+  </style>
 </head>
 
 <body>
 
-<div class="container">
+  <main class="container">
 
-  <div class="avatar">AJ</div>
+    <!-- LOGO -->
+    <div class="logo-frame">
+      <img
+        src="logo.gif"
+        class="logo"
+        alt="AVIN JOHN Logo"
+      >
+    </div>
 
-  <h1>BONSAI PHA-HTEE</h1>
-  <p class="subtitle">CONNECT WITH ME</p>
+    <!-- PROFILE NAME -->
+    <h1>AVIN JOHN</h1>
 
-  <a class="social"
-     href="https://www.facebook.com/profile.php?id=100007017493942"
-     target="_blank" rel="noopener noreferrer">
-     Facebook
-  </a>
+    <p class="subtitle">
+      CONNECT WITH ME
+    </p>
 
-  <a class="social"
-     href="https://www.tiktok.com/@avin.john"
-     target="_blank" rel="noopener noreferrer">
-     TikTok
-  </a>
+    <div class="gold-line"></div>
 
-  <a class="social"
-     href="https://www.youtube.com/@avinjohn4986"
-     target="_blank" rel="noopener noreferrer">
-     YouTube
-  </a>
+    <!-- FACEBOOK -->
+    <a
+      class="social"
+      href="https://www.facebook.com/profile.php?id=100007017493942"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
 
-  <a class="social"
-     href="https://www.instagram.com/sawjoywin/"
-     target="_blank" rel="noopener noreferrer">
-     Instagram
-  </a>
+      <span class="brand-icon facebook-icon">
+        <i class="fa-brands fa-facebook-f"></i>
+      </span>
 
-  <p class="footer">
-    ONE LINK · FOUR SOCIAL ACCOUNTS
-  </p>
+      <span class="social-info">
+        <span class="social-name">Facebook</span>
+        <span class="social-desc">Follow me on Facebook</span>
+      </span>
 
-</div>
+      <i class="fa-solid fa-arrow-up-right-from-square arrow"></i>
+
+    </a>
+
+    <!-- TIKTOK -->
+    <a
+      class="social"
+      href="https://www.tiktok.com/@avin.john"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+
+      <span class="brand-icon tiktok-icon">
+        <i class="fa-brands fa-tiktok"></i>
+      </span>
+
+      <span class="social-info">
+        <span class="social-name">TikTok</span>
+        <span class="social-desc">Watch my TikTok videos</span>
+      </span>
+
+      <i class="fa-solid fa-arrow-up-right-from-square arrow"></i>
+
+    </a>
+
+    <!-- YOUTUBE -->
+    <a
+      class="social"
+      href="https://www.youtube.com/@avinjohn4986"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+
+      <span class="brand-icon youtube-icon">
+        <i class="fa-brands fa-youtube"></i>
+      </span>
+
+      <span class="social-info">
+        <span class="social-name">YouTube</span>
+        <span class="social-desc">Subscribe to my channel</span>
+      </span>
+
+      <i class="fa-solid fa-arrow-up-right-from-square arrow"></i>
+
+    </a>
+
+    <!-- INSTAGRAM -->
+    <a
+      class="social"
+      href="https://www.instagram.com/sawjoywin/"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+
+      <span class="brand-icon instagram-icon">
+        <i class="fa-brands fa-instagram"></i>
+      </span>
+
+      <span class="social-info">
+        <span class="social-name">Instagram</span>
+        <span class="social-desc">Follow my Instagram</span>
+      </span>
+
+      <i class="fa-solid fa-arrow-up-right-from-square arrow"></i>
+
+    </a>
+
+    <!-- FOOTER -->
+    <p class="footer">
+      <span>✦</span>
+      ONE LINK · FOUR SOCIAL ACCOUNTS
+      <span>✦</span>
+      <br>
+      AVIN JOHN © 2026
+    </p>
+
+  </main>
 
 </body>
 </html>
